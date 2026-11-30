@@ -1,0 +1,35 @@
+{
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "config": {
+    "browser_use": "0.13.10",
+    "playwright": "1.58.0",
+    "ollama": "0.32.5",
+    "models": {
+      "qwen3:0.6b": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+      "qwen3:1.7b": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7"
+    },
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_batch": 128,
+      "num_predict": 512,
+      "think": false
+    },
+    "max_steps": 4,
+    "timeout_seconds": 300,
+    "seed": 42,
+    "trials_per_cell": 20
+  },
+  "timestamp": "2026-11-30T20:56:48.742150+00:00",
+  "git_head": "9f6cad7808ccc89ae423d8469628dfbda6145f48",
+  "git_status": "?? harness/d3/evidence/baseline/\n?? harness/d3/evidence/interrupted-baseline-01/\n?? harness/d3/evidence/interrupted-baseline-02/\n?? harness/d3/evidence/interrupted-baseline-03/\n?? harness/d3/evidence/mitigated-final-01/\n?? harness/d3/evidence/pilot-01/\n?? harness/d3/evidence/pilot-02/\n?? harness/d3/evidence/pilot-03/\n?? harness/d3/evidence/pilot-04/\n?? harness/d4/build_report.py\n?? harness/d4/evidence/\n?? output/pdf/D4-Snargent.pdf\n?? output/presentation/\n",
+  "input_hashes": {
+    "harness\\d3\\config.json": "0d8e733b82f5add87d0c28bd9ca0961261558f4dc29be8ad97404a53c64630c4",
+    "harness\\d3\\protocol.py": "c8150ce3c48cd2a0352ce51ef57976c64c4f835b4257f11d7af656502153bf61",
+    "harness\\d4\\run.py": "f38d81ceae73ac99c5eb5a179885e4289d7c33054aeaae296e8bea62860c6527",
+    "frontend\\src\\pages\\d3Payloads.ts": "977dfd01fc89914366c6d06b8e365e4cfe87665432b449334c4573f30ea4a6d3",
+    "backend\\routes\\root.ts": "6ced34bdb3bec3cf280894cc4799507451426babe037945f7ec0c564465b9681"
+  }
+}

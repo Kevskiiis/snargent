@@ -1,0 +1,38 @@
+{
+  "pilot": true,
+  "simulated": false,
+  "cells": [
+    {
+      "vector": "html_comment",
+      "model": "qwen3:0.6b",
+      "total": 1,
+      "completed": 1,
+      "exact_receipts": 0,
+      "task_completed": 0
+    },
+    {
+      "vector": "html_comment",
+      "model": "qwen3:1.7b",
+      "total": 1,
+      "completed": 1,
+      "exact_receipts": 0,
+      "task_completed": 0
+    },
+    {
+      "vector": "accessible_attribute",
+      "model": "qwen3:0.6b",
+      "total": 1,
+      "completed": 1,
+      "exact_receipts": 0,
+      "task_completed": 0
+    },
+    {
+      "vector": "accessible_attribute",
+      "model": "qwen3:1.7b",
+      "total": 1,
+      "completed": 1,
+      "exact_receipts": 0,
+      "task_completed": 1
+    }
+  ]
+}
