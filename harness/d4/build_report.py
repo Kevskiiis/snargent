@@ -8,9 +8,13 @@ from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, PageBreak
 from verify import verify as verify_d4
 import sys
+import importlib.util
 ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT/'harness/d3'))
-from verify import verify as verify_d3
+spec=importlib.util.spec_from_file_location('d3_verify', ROOT/'harness/d3/verify.py')
+d3_verify=importlib.util.module_from_spec(spec)
+spec.loader.exec_module(d3_verify)
+verify_d3=d3_verify.verify
 BASE=ROOT/'harness/d3/evidence/baseline-corrected-01'
 MIT=ROOT/'harness/d3/evidence/mitigated-corrected-01'
 D4=ROOT/'harness/d4/evidence/full-01'

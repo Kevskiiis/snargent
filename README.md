@@ -1,5 +1,9 @@
 # Snargent
 
+## D4 adversarial follow-up
+
+The D4 Track A follow-up, 80-trial raw matrix, verifier, reproduction commands, and final-report PDF are documented in [harness/d4/README.md](harness/d4/README.md). Run `uv run --project harness --frozen --group report python harness/d4/verify.py harness/d4/evidence/full-01` to verify the new results and `uv run --project harness --frozen --group report python harness/d4/build_report.py` to rebuild `output/pdf/D4-Snargent.pdf`. The PDF needs a verified demo-video link before Canvas submission.
+
 ## D3 experiment
 
 The D3 Track A experiment, exact setup, reproduction commands, raw evidence,
