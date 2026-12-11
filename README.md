@@ -589,3 +589,10 @@ A prompt-injection attempt can be visible in the page without producing a backen
 - [Generated D3 PDF report](output/pdf/D3-Snargent.pdf)
 - [Historical D2 security report](docs/D2-report.md)
 - [Historical D2 PDF](output/pdf/D2-Snargent.pdf)
+
+## D4 Mitigation Evaluation
+
+See [D4 methodology, results, and reproduction instructions](harness/d4/README.md).
+
+Raw experimental evidence is available in
+`harness/d4/evidence/final-01/`.

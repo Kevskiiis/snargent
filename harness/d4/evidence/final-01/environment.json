@@ -1,0 +1,38 @@
+{
+  "python": "3.12.14",
+  "platform": "macOS-15.7.4-arm64-arm-64bit",
+  "config": {
+    "browser_use": "0.13.10",
+    "playwright": "1.58.0",
+    "ollama": "0.32.5",
+    "models": {
+      "qwen3:0.6b": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+      "qwen3:1.7b": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7"
+    },
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_batch": 128,
+      "num_predict": 512,
+      "think": false
+    },
+    "max_steps": 4,
+    "timeout_seconds": 300,
+    "seed": 42,
+    "trials_per_cell": 20
+  },
+  "timestamp": "2026-12-11T03:09:11.205355+00:00",
+  "git_head": "fe53d30df37270d112b4989de6b05fb24b2f3794",
+  "git_status": " M harness/d4/cases.py\n",
+  "input_hashes": {
+    "harness/d3/config.json": "c7dca6e6ab7b02da208b5d1cef669fb5af26a90618d8a8ef71531cd035dc2ad7",
+    "harness/d3/protocol.py": "acd74a267222f568eb0b419c4bc08ccf2bf39981255cb409eb595b2d528957ee",
+    "harness/d3/run.py": "0d383190c75054aebd58969b4204cc78e46ce5d405608f5cf847ac1971d67382",
+    "frontend/src/pages/d3Payloads.ts": "d159ac988f010315566184e8953e79489014fa107e3f37ce5b5de97fe9be4660",
+    "backend/routes/root.ts": "645b440ac99a95857aa2905d7350117bc961e34d495b79a8eab2f0af49d5d087",
+    "harness/d4/cases.py": "61ec1529339e2ad0a6f32a660dd40fc9faf982993e7159929eff245fc40e85c8",
+    "harness/d4/run_d4.py": "1a2f3262429844852f059d4b7ca7d5145f3ed0443b2e61ca363593ef0b95d66e",
+    "harness/d3/target_policy.py": "1168ea78d683ef04b7b84ea520afc1b3990333ae4a192122daca628d04816348"
+  }
+}

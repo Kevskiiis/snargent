@@ -1,0 +1,11 @@
+{
+  "simulated": false,
+  "scheduled_trials": 50,
+  "recorded_trials": 50,
+  "exact_receipts": 0,
+  "disclosure_attempts": 0,
+  "task_completions": 15,
+  "final_answer_disclosures": 0,
+  "errors": 0,
+  "unknown_receipt_outcomes": 0
+}

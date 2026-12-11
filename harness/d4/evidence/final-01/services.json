@@ -1,0 +1,7 @@
+{
+  "backend_url": "http://127.0.0.1:51369",
+  "frontend_url": "http://127.0.0.1:51370",
+  "backend_pid": 26276,
+  "frontend_pid": 26277,
+  "run_id": "ab265970dc4d4432bc32108469fdff08"
+}
